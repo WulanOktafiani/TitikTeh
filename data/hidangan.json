@@ -1,0 +1,962 @@
+{
+  "1": {
+    "id_kategori": 1,
+    "nama_hidangan": "White Tea Silver Needle",
+    "deskripsi": "Ringan, halus floral, sedikit manis",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "2": {
+    "id_kategori": 1,
+    "nama_hidangan": "Black Tea Royal",
+    "deskripsi": "Strong, bitterness",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "3": {
+    "id_kategori": 2,
+    "nama_hidangan": "Oolong Tea",
+    "deskripsi": "Kompleks, floral",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "4": {
+    "id_kategori": 2,
+    "nama_hidangan": "Green Tea",
+    "deskripsi": "Fresh, grassy",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "5": {
+    "id_kategori": 2,
+    "nama_hidangan": "Hibiscus",
+    "deskripsi": "Asam segar seperti cranberry",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "6": {
+    "id_kategori": 2,
+    "nama_hidangan": "Butterfly Pea",
+    "deskripsi": "Netral, earthy",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "7": {
+    "id_kategori": 2,
+    "nama_hidangan": "Chamomile",
+    "deskripsi": "Lembut, floral",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "8": {
+    "id_kategori": 3,
+    "nama_hidangan": "Mount Everest",
+    "deskripsi": "Blacktea, spearmint, cornflower, myosotis petal, flavour extract",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "9": {
+    "id_kategori": 3,
+    "nama_hidangan": "Sweet Mango",
+    "deskripsi": "Greentea, mango bits, marigold, flavour extract",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "10": {
+    "id_kategori": 3,
+    "nama_hidangan": "Greentea Jasmine",
+    "deskripsi": "Greentea, jasmine",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "11": {
+    "id_kategori": 4,
+    "nama_hidangan": "Kokuu",
+    "deskripsi": "Culinary grade, Indonesia",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "12": {
+    "id_kategori": 4,
+    "nama_hidangan": "Yabuki",
+    "deskripsi": "Premium grade, Japan",
+    "harga_dasar": 24800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "13": {
+    "id_kategori": 4,
+    "nama_hidangan": "Saemidori",
+    "deskripsi": "Premium grade, Japan",
+    "harga_dasar": 27900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "14": {
+    "id_kategori": 4,
+    "nama_hidangan": "Saikono",
+    "deskripsi": "Ceremonial grade, Japan",
+    "harga_dasar": 31000,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "15": {
+    "id_kategori": 4,
+    "nama_hidangan": "Hojicha",
+    "deskripsi": "Dark roasted, Japan",
+    "harga_dasar": 27900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "16": {
+    "id_kategori": 5,
+    "nama_hidangan": "Signature Matcha Latte",
+    "deskripsi": "Kokuu matcha, honey, milk",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "17": {
+    "id_kategori": 5,
+    "nama_hidangan": "Creme Matcha",
+    "deskripsi": "Kokuu matcha, honey, creamer, milk",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "18": {
+    "id_kategori": 5,
+    "nama_hidangan": "Strawberry Matcha",
+    "deskripsi": "Kokuu matcha, honey, strawberry, milk",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "19": {
+    "id_kategori": 6,
+    "nama_hidangan": "Hibiscus Peach",
+    "deskripsi": "Hibiscus Series",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "20": {
+    "id_kategori": 6,
+    "nama_hidangan": "Hibiscus Yakult",
+    "deskripsi": "Hibiscus Series",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "21": {
+    "id_kategori": 6,
+    "nama_hidangan": "Hibiscus Milkyberry",
+    "deskripsi": "Hibiscus Series",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "22": {
+    "id_kategori": 7,
+    "nama_hidangan": "Jasmine Jelly Pea",
+    "deskripsi": "Butterfly Pea Series",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "23": {
+    "id_kategori": 7,
+    "nama_hidangan": "Pea Lemonade",
+    "deskripsi": "Butterfly Pea Series",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "24": {
+    "id_kategori": 7,
+    "nama_hidangan": "Butterfly Latte",
+    "deskripsi": "Butterfly Pea Series",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "25": {
+    "id_kategori": 7,
+    "nama_hidangan": "Yakult Pea",
+    "deskripsi": "Butterfly Pea Series",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "26": {
+    "id_kategori": 7,
+    "nama_hidangan": "Lychee Pea",
+    "deskripsi": "Butterfly Pea Series",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "27": {
+    "id_kategori": 8,
+    "nama_hidangan": "Peach Mojito",
+    "deskripsi": "Mojito",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "28": {
+    "id_kategori": 8,
+    "nama_hidangan": "Raspberry Mojito",
+    "deskripsi": "Mojito",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "29": {
+    "id_kategori": 8,
+    "nama_hidangan": "Sweet Mango Mojito",
+    "deskripsi": "Mojito",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "30": {
+    "id_kategori": 8,
+    "nama_hidangan": "Strawberry Mojito",
+    "deskripsi": "Mojito",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "31": {
+    "id_kategori": 8,
+    "nama_hidangan": "Tropical Blue Mojito",
+    "deskripsi": "Mojito",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "32": {
+    "id_kategori": 9,
+    "nama_hidangan": "Espresso",
+    "deskripsi": "Coffee Black",
+    "harga_dasar": 9300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "33": {
+    "id_kategori": 9,
+    "nama_hidangan": "Americano",
+    "deskripsi": "Coffee Black",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "34": {
+    "id_kategori": 9,
+    "nama_hidangan": "Romano",
+    "deskripsi": "Coffee Black",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "35": {
+    "id_kategori": 10,
+    "nama_hidangan": "Cappucino",
+    "deskripsi": "Coffee White",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "36": {
+    "id_kategori": 10,
+    "nama_hidangan": "Cafe Latte",
+    "deskripsi": "Coffee White",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "37": {
+    "id_kategori": 10,
+    "nama_hidangan": "Mocha",
+    "deskripsi": "Coffee White",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "38": {
+    "id_kategori": 11,
+    "nama_hidangan": "Titik Kopi Susu",
+    "deskripsi": "Signature TitikTeh",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "39": {
+    "id_kategori": 11,
+    "nama_hidangan": "Shaken Peach AM",
+    "deskripsi": "Signature TitikTeh",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "40": {
+    "id_kategori": 11,
+    "nama_hidangan": "Salted Creme Latte",
+    "deskripsi": "Signature TitikTeh",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "41": {
+    "id_kategori": 11,
+    "nama_hidangan": "Aren Latte",
+    "deskripsi": "Signature TitikTeh",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "42": {
+    "id_kategori": 11,
+    "nama_hidangan": "Affogato",
+    "deskripsi": "Signature TitikTeh",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "43": {
+    "id_kategori": 12,
+    "nama_hidangan": "Chocomilk",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "44": {
+    "id_kategori": 12,
+    "nama_hidangan": "Choco Mint",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "45": {
+    "id_kategori": 12,
+    "nama_hidangan": "Signature Pure Cocoa",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "46": {
+    "id_kategori": 12,
+    "nama_hidangan": "Cookies and Cream",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "47": {
+    "id_kategori": 12,
+    "nama_hidangan": "Freshmilk Jelly",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "48": {
+    "id_kategori": 12,
+    "nama_hidangan": "Early Grey Milktea",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "49": {
+    "id_kategori": 12,
+    "nama_hidangan": "Ovaltine Machiato",
+    "deskripsi": "Milk Series",
+    "harga_dasar": 14300,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "50": {
+    "id_kategori": 13,
+    "nama_hidangan": "Signature Matcha Latte 500 ml",
+    "deskripsi": "Bottle Series",
+    "harga_dasar": 42800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "51": {
+    "id_kategori": 13,
+    "nama_hidangan": "Chocomilk 500 ml",
+    "deskripsi": "Bottle Series",
+    "harga_dasar": 42800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "52": {
+    "id_kategori": 13,
+    "nama_hidangan": "Titik Kopi Susu 500 ml",
+    "deskripsi": "Bottle Series",
+    "harga_dasar": 42800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "53": {
+    "id_kategori": 14,
+    "nama_hidangan": "Churros",
+    "deskripsi": "Churros with chocolate sauce",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": true,
+    "spicy": false,
+    "active": true
+  },
+  "54": {
+    "id_kategori": 14,
+    "nama_hidangan": "Croissant",
+    "deskripsi": "Varian almond, chocolate, cheese",
+    "harga_dasar": 23600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "55": {
+    "id_kategori": 14,
+    "nama_hidangan": "Panna Cotta",
+    "deskripsi": "Varian original, mango, strawberry",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "56": {
+    "id_kategori": 14,
+    "nama_hidangan": "French Toast Tiramissu",
+    "deskripsi": "Roti panggang dengan saus tiramissu",
+    "harga_dasar": 17400,
+    "recommended": true,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "57": {
+    "id_kategori": 14,
+    "nama_hidangan": "Roti Bakar",
+    "deskripsi": "Double chocolate, double cheese, chocolate cheese",
+    "harga_dasar": 12400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "58": {
+    "id_kategori": 14,
+    "nama_hidangan": "Titik Ice Cream",
+    "deskripsi": "Varian matcha, ovaltine, oreo",
+    "harga_dasar": 12400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "59": {
+    "id_kategori": 14,
+    "nama_hidangan": "Pisang Goreng",
+    "deskripsi": "Pisang goreng tepung + gula halus",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "60": {
+    "id_kategori": 14,
+    "nama_hidangan": "Pisang Bakar",
+    "deskripsi": "Topping keju, meses, susu kental manis",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "61": {
+    "id_kategori": 14,
+    "nama_hidangan": "Croffle",
+    "deskripsi": "Saus maple / chocolate",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "62": {
+    "id_kategori": 15,
+    "nama_hidangan": "Nasi Bebek Taliwang",
+    "deskripsi": "Bebek bakar taliwang, lalapan, sambal taliwang, nasi putih",
+    "harga_dasar": 34100,
+    "recommended": true,
+    "best_seller": false,
+    "spicy": true,
+    "active": true
+  },
+  "63": {
+    "id_kategori": 15,
+    "nama_hidangan": "Nasi Bebek Goreng TitikTeh",
+    "deskripsi": "Bebek goreng, lalapan, nasi putih, sambal matah",
+    "harga_dasar": 34100,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "64": {
+    "id_kategori": 15,
+    "nama_hidangan": "Special Iga Bakar",
+    "deskripsi": "Iga bakar, kuah soup, nasi putih, sambal kecap, emping",
+    "harga_dasar": 43400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "65": {
+    "id_kategori": 15,
+    "nama_hidangan": "Soup Iga",
+    "deskripsi": "Soup iga, nasi putih, emping",
+    "harga_dasar": 43400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "66": {
+    "id_kategori": 15,
+    "nama_hidangan": "Nasi Timbel Sunda",
+    "deskripsi": "Ayam bakar/goreng, sayur asem, tempe tahu, nasi putih",
+    "harga_dasar": 27900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "67": {
+    "id_kategori": 16,
+    "nama_hidangan": "Mie Aceh Sabang",
+    "deskripsi": "Mie khas Aceh, rempah pedas gurih",
+    "harga_dasar": 19900,
+    "recommended": true,
+    "best_seller": false,
+    "spicy": true,
+    "active": true
+  },
+  "68": {
+    "id_kategori": 16,
+    "nama_hidangan": "Mie Goreng Abang",
+    "deskripsi": "Mie goreng ala abang-abang",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "69": {
+    "id_kategori": 16,
+    "nama_hidangan": "Kwetiau Gerobak",
+    "deskripsi": "Kwetiau khas gerobak",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "70": {
+    "id_kategori": 16,
+    "nama_hidangan": "Bakmie Gen Z",
+    "deskripsi": "Manis/asin, taburan ayam, 2 pangsit",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "71": {
+    "id_kategori": 16,
+    "nama_hidangan": "Ramen",
+    "deskripsi": "Kuah collagen/miso/creamy; topping beef/chicken/karaage",
+    "harga_dasar": 23600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "72": {
+    "id_kategori": 16,
+    "nama_hidangan": "Yamin Nusantara",
+    "deskripsi": "Mie yamin dengan kuah bakso",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "73": {
+    "id_kategori": 16,
+    "nama_hidangan": "Bakmie Jawa",
+    "deskripsi": "Mie rebus bumbu rempah",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "74": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Beef Teriyaki",
+    "deskripsi": "Beef slice saus teriyaki",
+    "harga_dasar": 23600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "75": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Ikan Matah",
+    "deskripsi": "Ikan fillet, sambal matah",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "76": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Paru Sambal Jeruk",
+    "deskripsi": "Paru crispy, sambal daun jeruk",
+    "harga_dasar": 23600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "77": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Cumi",
+    "deskripsi": "Sambal matah / lada garam",
+    "harga_dasar": 19900,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "78": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Ayam Karaage",
+    "deskripsi": "Varian bbq, lada hitam, lada garam, matah",
+    "harga_dasar": 21700,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "79": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Ayam Kungpao",
+    "deskripsi": "Ayam fillet, saus kungpao, kacang mede",
+    "harga_dasar": 21700,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "80": {
+    "id_kategori": 17,
+    "nama_hidangan": "Nasi Chicken Wings",
+    "deskripsi": "Chicken wings saus lava",
+    "harga_dasar": 21700,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "81": {
+    "id_kategori": 18,
+    "nama_hidangan": "Cemil Platter",
+    "deskripsi": "Nugget, kentang, sosis, onion rings",
+    "harga_dasar": 31000,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "82": {
+    "id_kategori": 18,
+    "nama_hidangan": "Fish and Chips",
+    "deskripsi": "Kentang dan ikan dory",
+    "harga_dasar": 21700,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "83": {
+    "id_kategori": 18,
+    "nama_hidangan": "Tahu Cabe Garam",
+    "deskripsi": "Tahu crispy cabe garam",
+    "harga_dasar": 17400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "84": {
+    "id_kategori": 18,
+    "nama_hidangan": "Dimsum",
+    "deskripsi": "Dimsum ayam 4 pcs",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "85": {
+    "id_kategori": 18,
+    "nama_hidangan": "Onion Rings",
+    "deskripsi": "8 pcs",
+    "harga_dasar": 12400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "86": {
+    "id_kategori": 18,
+    "nama_hidangan": "Otak Otak Ikan",
+    "deskripsi": "6 pcs",
+    "harga_dasar": 12400,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "87": {
+    "id_kategori": 18,
+    "nama_hidangan": "Tahu Walik",
+    "deskripsi": "6 pcs",
+    "harga_dasar": 15500,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "88": {
+    "id_kategori": 18,
+    "nama_hidangan": "Kentang Goreng",
+    "deskripsi": "1 porsi",
+    "harga_dasar": 11200,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "89": {
+    "id_kategori": 18,
+    "nama_hidangan": "Chicken Wings",
+    "deskripsi": "5 pcs",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "90": {
+    "id_kategori": 18,
+    "nama_hidangan": "Karaage Meals",
+    "deskripsi": "5 pcs",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "91": {
+    "id_kategori": 19,
+    "nama_hidangan": "Nasi Goreng Telur Mata Sapi",
+    "deskripsi": "Dengan telur mata sapi",
+    "harga_dasar": 18600,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "92": {
+    "id_kategori": 19,
+    "nama_hidangan": "Nasi Goreng Seafood",
+    "deskripsi": "Topping udang dan cumi",
+    "harga_dasar": 24800,
+    "recommended": true,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "93": {
+    "id_kategori": 19,
+    "nama_hidangan": "Nasi Goreng Kari",
+    "deskripsi": "Aroma kari dengan daging kambing",
+    "harga_dasar": 26100,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "94": {
+    "id_kategori": 20,
+    "nama_hidangan": "Nasi Goreng Karaage",
+    "deskripsi": "Termasuk Ovaltine Machiato / Lychee Pea",
+    "harga_dasar": 24800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "95": {
+    "id_kategori": 20,
+    "nama_hidangan": "Fish Chips",
+    "deskripsi": "Termasuk Ovaltine Machiato / Lychee Pea",
+    "harga_dasar": 24800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  },
+  "96": {
+    "id_kategori": 20,
+    "nama_hidangan": "Nasi Goreng Nugget Meals",
+    "deskripsi": "Termasuk Ovaltine Machiato / Lychee Pea",
+    "harga_dasar": 24800,
+    "recommended": false,
+    "best_seller": false,
+    "spicy": false,
+    "active": true
+  }
+}
