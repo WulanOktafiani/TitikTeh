@@ -1,0 +1,26 @@
+{
+  "1": {
+    "keterangan": "Tunai",
+    "beban_persen": 0
+  },
+  "2": {
+    "keterangan": "Qris",
+    "beban_persen": 0.7
+  },
+  "3": {
+    "keterangan": "Kartu Debit",
+    "beban_persen": 1
+  },
+  "4": {
+    "keterangan": "Kartu Kredit",
+    "beban_persen": 2
+  },
+  "5": {
+    "keterangan": "Transfer",
+    "beban_persen": 0
+  },
+  "6": {
+    "keterangan": "E-Wallet",
+    "beban_persen": 0.7
+  }
+}
