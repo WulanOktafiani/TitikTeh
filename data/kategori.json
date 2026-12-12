@@ -1,0 +1,82 @@
+{
+  "1": {
+    "nama_kategori": "Single Origin Tea",
+    "is_hidangan": true
+  },
+  "2": {
+    "nama_kategori": "Other Single Origin Tea",
+    "is_hidangan": true
+  },
+  "3": {
+    "nama_kategori": "Tea Blend / Artisan Tea",
+    "is_hidangan": true
+  },
+  "4": {
+    "nama_kategori": "Speciality Matcha",
+    "is_hidangan": true
+  },
+  "5": {
+    "nama_kategori": "Matcha Selections",
+    "is_hidangan": true
+  },
+  "6": {
+    "nama_kategori": "Hibiscus Series",
+    "is_hidangan": true
+  },
+  "7": {
+    "nama_kategori": "Butterfly Pea Series",
+    "is_hidangan": true
+  },
+  "8": {
+    "nama_kategori": "Mojito",
+    "is_hidangan": true
+  },
+  "9": {
+    "nama_kategori": "Coffee Black",
+    "is_hidangan": true
+  },
+  "10": {
+    "nama_kategori": "Coffee White",
+    "is_hidangan": true
+  },
+  "11": {
+    "nama_kategori": "Signature TitikTeh",
+    "is_hidangan": true
+  },
+  "12": {
+    "nama_kategori": "Milk Series",
+    "is_hidangan": true
+  },
+  "13": {
+    "nama_kategori": "Bottle Series",
+    "is_hidangan": true
+  },
+  "14": {
+    "nama_kategori": "Dessert",
+    "is_hidangan": true
+  },
+  "15": {
+    "nama_kategori": "Indonesian Favorites",
+    "is_hidangan": true
+  },
+  "16": {
+    "nama_kategori": "Noodle Edition",
+    "is_hidangan": true
+  },
+  "17": {
+    "nama_kategori": "Rice Bowl",
+    "is_hidangan": true
+  },
+  "18": {
+    "nama_kategori": "Cemil Edition",
+    "is_hidangan": true
+  },
+  "19": {
+    "nama_kategori": "Nasi Goreng",
+    "is_hidangan": true
+  },
+  "20": {
+    "nama_kategori": "Kids Meals",
+    "is_hidangan": true
+  }
+}
