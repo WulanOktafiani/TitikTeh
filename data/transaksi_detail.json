@@ -1,0 +1,51 @@
+{
+    "1": {
+        "id_transaksi": 1,
+        "id_hidangan": 1,
+        "harga_jual": 24973.6,
+        "qty": 1,
+        "sub_total": 24973.6
+    },
+    "2": {
+        "id_transaksi": 1,
+        "id_hidangan": 4,
+        "harga_jual": 23040.16,
+        "qty": 1,
+        "sub_total": 23040.16
+    },
+    "3": {
+        "id_transaksi": 1,
+        "id_hidangan": 6,
+        "harga_jual": 23040.16,
+        "qty": 1,
+        "sub_total": 23040.16
+    },
+    "4": {
+        "id_transaksi": 1,
+        "id_hidangan": 9,
+        "harga_jual": 23040.16,
+        "qty": 2,
+        "sub_total": 46080.32
+    },
+    "5": {
+        "id_transaksi": 2,
+        "id_hidangan": 9,
+        "harga_jual": 23040.16,
+        "qty": 1,
+        "sub_total": 23040.16
+    },
+    "6": {
+        "id_transaksi": 2,
+        "id_hidangan": 10,
+        "harga_jual": 23040.16,
+        "qty": 1,
+        "sub_total": 23040.16
+    },
+    "7": {
+        "id_transaksi": 2,
+        "id_hidangan": 13,
+        "harga_jual": 44952.48,
+        "qty": 2,
+        "sub_total": 89904.96
+    }
+}
