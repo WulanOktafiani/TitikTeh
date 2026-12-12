@@ -7,6 +7,8 @@ from hidangan.view import tampilkan_menu_hidangan
 from kategori_persentase.view import tampilkan_menu_persentase
 from user.view import tampilkan_menu_user
 from persentase_penyajian.view import tampilkan_menu_relasi
+from transaksi.view import tampilkan_menu_transaksi
+from transaksi_detail.view import tampilkan_menu_detail
 from utils import bersihkan_layar, input_angka
 
 
@@ -25,9 +27,11 @@ def tampilkan_menu_utama() -> None:
         print("7. Kategori Persentase")
         print("8. User")
         print("9. Persentase Penyajian")
+        print("10. Transaksi")
+        print("11. Transaksi Detail")
         print("0. Keluar Program")
 
-        pilihan: int = input_angka("Pilih menu utama (0-9): ")
+        pilihan: int = input_angka("Pilih menu utama (0-11): ")
 
         if pilihan == 0:
             print("Terima kasih! \nProgram selesai.")
@@ -59,6 +63,12 @@ def tampilkan_menu_utama() -> None:
         elif pilihan == 9:
             bersihkan_layar()
             tampilkan_menu_relasi()
+        elif pilihan == 10:
+            bersihkan_layar()
+            tampilkan_menu_transaksi()
+        elif pilihan == 11:
+            bersihkan_layar()
+            tampilkan_menu_detail()
         else:
             bersihkan_layar()
             print("Pilihan tidak valid. Silakan ulangi lagi.")
